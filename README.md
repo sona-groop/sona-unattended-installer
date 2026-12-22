@@ -1,5 +1,10 @@
 # Sona installer with no questions
 
+> **Not working, and no longer offered.** This network installer does not
+> work at the moment, so its downloads have been taken down. To install
+> Sona, download the install disc from https://sonalinux.com and write it
+> to a USB stick.
+
 An installer for [Sona](https://github.com/chasecichorz/Sona), the Linux for
 blind people, that asks no questions. Start the computer from it, walk away,
 and come back to a talking Sona.
